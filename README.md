@@ -22,16 +22,16 @@ An interaction requirement combines an Action, an Object, and a Context. Each pa
 
 | Category | Pattern | Purpose |
 | --- | --- | --- |
-| Extraction | **Find Element** | Locate a target UI element and establish a reference for subsequent interactions. |
-| Extraction | **Read Element** | Retrieve content, attributes, or properties from a target element. |
+| Extraction | **Find** | Determine the existence or location of a target object and establish a reference for subsequent interactions. |
+| Extraction | **Read** | Retrieve content, attributes, or properties from a target element. |
 | Extraction | **Observe** | Monitor a target object for changes over time. |
-| Modification | **Write Element** | Insert or update data, values, or properties in a target element. |
-| Modification | **Delete Element** | Remove an element, or the data it holds (such as the text in a field), from the interface. |
-| Modification | **Disable Element** | Suppress or deactivate an interfering element so the task can proceed. |
+| Modification | **Write** | Insert or update data, values, or properties in a target element. |
+| Modification | **Delete** | Remove an element, or the data it holds (such as the text in a field), from the interface. |
+| Modification | **Disable** | Suppress or deactivate an interfering element so the task can proceed. |
 | Control | **Open** | Establish a new execution context through a UI interaction to access a resource. |
 | Control | **Activate** | Invoke the functional behaviour of an interactive control. |
 | Control | **Hover** | Trigger hover-dependent content or behaviour, such as a tooltip or menu. |
-| Control | **Switch Context** | Move the bot's active execution context to another application or window. |
+| Control | **Switch instance** | Change the active system, application or UI group, such as moving to another application or window. |
 | Control | **Scroll** | Adjust the viewport to reveal elements for subsequent interaction. |
 | Control | **Focus** | Assign input focus to a designated element. |
 | Control | **Refresh** | Update or reload an interface element or view to show current information. |
