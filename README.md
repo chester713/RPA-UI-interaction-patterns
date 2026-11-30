@@ -11,10 +11,10 @@ A vendor-independent collection of 14 user interface (UI) interaction patterns f
 
 The collection uses the **Action–Object–Method–Context (AOMC)** model to describe UI interactions:
 
-- **Action:** what the bot needs to do, such as find, read, write, or activate.
-- **Object:** what the bot interacts with, such as an HTML element, a UI element exposed through an accessibility interface, or a visual element on screen.
-- **Method:** how the interaction can be implemented, such as DOM parsing or manipulation, application object model parsing or manipulation, UI Automation tree parsing or manipulation, visual recognition, or hardware input simulation.
-- **Context:** the environment in which the interaction takes place, such as a web, desktop, or screen environment.
+- **Action:** what the bot does, the interaction objective, such as find, read, write, activate, or close. Actions fall into three categories: extraction, modification, and control.
+- **Object:** the target of the action, at one of four levels of the UI hierarchy: a UI element (e.g. a button or text box), a UI group (e.g. a window, dialog, browser tab, or worksheet), an application, or the system. The level does not depend on the environment: a dialog is a UI group whether it is rendered in a web page, a desktop application, or a virtual desktop.
+- **Method:** how the action is performed, classified by interaction type and by purpose (perception or manipulation): object model-based (object model parsing or manipulation, e.g. through the DOM of a web page or the object model of a desktop application), accessibility-based (accessibility tree parsing or manipulation, e.g. through UI Automation), or surface (visual recognition, input event simulation). Where several apply, they are preferred in that order.
+- **Context:** the execution environment, which determines how target objects are exposed and so which methods apply: a web environment (the DOM, the accessibility tree, and the rendered screen), a desktop environment (accessibility APIs and, where the application exposes one, its object model, and the rendered screen), or a screen environment (only the rendered pixels, e.g. an application in a virtual desktop).
 
 An interaction requirement combines an Action, an Object, and a Context. Each pattern links that requirement to one or more automation Methods: it has one variant per context, listing the applicable methods in order of priority, and applicability conditions explaining when a method can be used. This provides a common vocabulary for discussing UI automation across RPA tools.
 
