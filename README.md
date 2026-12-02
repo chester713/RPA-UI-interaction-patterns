@@ -5,7 +5,7 @@ A vendor-independent collection of 14 user interface (UI) interaction patterns f
 ## Explore the research
 
 - **[Read the full pattern collection (PDF)](https://github.com/chester713/RPA-UI-interaction-patterns/blob/main/RPA_UI_Interaction_Patterns.pdf)** — pattern descriptions, motivations, variants, applicability conditions, operations, and examples.
-- **[Inspect the prototype source code](https://github.com/chester713/rpa-ui-log-analyzer)** — the RPA UI Log Analyzer, a research prototype demonstrating a pattern-guided recommendation approach, with setup instructions and a sample UI event log.
+- **[Inspect the prototype source code](https://github.com/chester713/rpa-ui-log-analyzer)** — RPA UI Interaction Design Discovery, a research prototype demonstrating pattern-guided discovery of RPA UI interaction design, with setup instructions and a sample UI event log.
 
 ## About the patterns
 
@@ -46,9 +46,9 @@ As we continue advancing this research, we are eager to gather insights from pra
 
 ## Recommendation prototype
 
-The [RPA UI Log Analyzer](https://github.com/chester713/rpa-ui-log-analyzer) demonstrates how the patterns can guide automation-Method recommendations from recorded UI interaction logs. Its approach has two stages:
+[RPA UI Interaction Design Discovery](https://github.com/chester713/rpa-ui-log-analyzer) demonstrates how the patterns can guide the design of a bot's UI interactions from recorded UI interaction logs. Its approach, pattern-guided discovery of RPA UI interaction design, has two stages:
 
-1. **Task interpretation:** group recorded events and infer the activities they represent.
-2. **Method recommendation:** match interpreted activities to patterns and recommend automation Methods based on the identified context.
+1. **Identify design requirements:** group recorded events into the UI activities they represent, add the implicit activities a bot needs, and identify each activity's Action, Object, and Context.
+2. **Recommend solution:** match each activity to its pattern and recommend up to three automation Methods for its Context, in order of priority.
 
-The PDF documents the pattern collection; the separate prototype repository contains the implementation of the recommendation approach. Recommendations support design decisions and require checking against the target application and the applicable pattern conditions. See the prototype's README for usage instructions and known limitations.
+The PDF documents the pattern collection; the separate prototype repository contains the implementation of the approach. Recommendations support design decisions and require checking against the target application and the applicable pattern conditions. See the prototype's README for usage instructions and known limitations.
